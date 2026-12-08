@@ -1,0 +1,2 @@
+poisoned_labels,flagged,poisoned_caught,poisoned_catch_rate,clean_labels_wrongly_flagged,clean_flag_rate,flagged_relabelled_correctly
+714,436,313,0.438375350140056,123,0.01914396887159533,313
